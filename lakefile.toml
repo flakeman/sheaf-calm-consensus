@@ -1,0 +1,9 @@
+name = "sheaf-calm-consensus"
+version = "0.1.0"
+defaultTargets = ["SheafCalm", "Challenge"]
+
+[[lean_lib]]
+name = "SheafCalm"
+
+[[lean_lib]]
+name = "Challenge"
